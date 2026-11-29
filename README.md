@@ -11,7 +11,11 @@ Software developer with an interest in fintech, building projects in Python and 
 
 ## 🚀 Projects
 
-Project repositories are being added. Check the pinned repositories above.
+| Project | What it does | Tech |
+| --- | --- | --- |
+| [emi-sip-calculator](https://github.com/mohdamanfintech/emi-sip-calculator) | Loan EMI and SIP return calculator for the command line, with tests | Python |
+| [emi-sip-calculator-java](https://github.com/mohdamanfintech/emi-sip-calculator-java) | The same calculator written in Java | Java |
+| [expense-tracker](https://github.com/mohdamanfintech/expense-tracker) | Track expenses in a CSV file and see totals by category and month | Python |
 
 ## 📫 Connect with me
 
