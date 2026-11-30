@@ -15,9 +15,11 @@ Software developer with an interest in fintech, building projects in Python and 
 
 | Project | What it does | Tech |
 | --- | --- | --- |
+| [portfolio-risk-analyzer](https://github.com/mohdamanfintech/portfolio-risk-analyzer) | Return, volatility, Sharpe ratio, drawdown and VaR for a stock portfolio, plus a Monte Carlo search for better weights | Python, NumPy |
+| [loan-default-prediction](https://github.com/mohdamanfintech/loan-default-prediction) | Compares logistic regression and random forest for predicting loan default, on synthetic data | Python, scikit-learn |
+| [expense-tracker](https://github.com/mohdamanfintech/expense-tracker) | Track expenses in a CSV file and see totals by category and month | Python |
 | [emi-sip-calculator](https://github.com/mohdamanfintech/emi-sip-calculator) | Loan EMI and SIP return calculator for the command line, with tests | Python |
 | [emi-sip-calculator-java](https://github.com/mohdamanfintech/emi-sip-calculator-java) | The same calculator written in Java | Java |
-| [expense-tracker](https://github.com/mohdamanfintech/expense-tracker) | Track expenses in a CSV file and see totals by category and month | Python |
 
 ## 📫 Connect with me
 
