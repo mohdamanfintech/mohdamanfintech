@@ -1,6 +1,8 @@
-# Hi, I'm Mohd Aman 👋
+# Hi, I'm Mohammad Aman 👋
 
 Software developer with an interest in fintech, building projects in Python and Java.
+
+📍 Greater Noida, India
 
 ## 🛠️ Skills
 
@@ -20,3 +22,4 @@ Software developer with an interest in fintech, building projects in Python and 
 ## 📫 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-aman-78a7a)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ma9355673@gmail.com)
