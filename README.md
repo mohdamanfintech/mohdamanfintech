@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Mohammad%20Aman&fontSize=46&fontColor=ffffff&desc=Python%20%7C%20Java%20%7C%20Fintech%20%26%20Data&descAlignY=70&descSize=18" width="100%" alt="Mohammad Aman banner" />
+<img src="banner.png" width="100%" alt="Mohammad Aman banner" />
 
 ### 👋 Hi, I'm Mohammad Aman
 
